@@ -145,7 +145,7 @@ antonio en esta lnea la foto
 
 Como podemos observar a día de hoy, somos testigos del impacto tanto económica y medioambiental que causa dichos eventos históricos y nos ha parecido interesante enfocar nuestro proyecto analizando las consecuencias que ha dejado atrás dándole así un significado a nuestro programa a pesar de ser muy simple podemos contrastar los datos anteriormente vistos.
 
-3. TUTORIAL DEL PROGRAMA
+###3. TUTORIAL DEL PROGRAMA
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 El programa es muy sencillo con un menu muy visual donde el usuario tendrá que introducir el número de la opción que desea conocer que aparece indicado en la pantalla. Todas las decisiones que el usuario tome se usará las teclas de los números correspondientes, en el cual una vez terminado las opciones vuelve al panel principal con un mensaje de volviendo al panel principal.
@@ -156,7 +156,9 @@ Las decisiones que el usuario acceda se dejara un registro de lo hecho anteriorm
 
 También servirá de ayuda el diagrama de flujo que dejaremos adjuntado en la carpeta
 
-4. FUNCIONES IMPLEMENTADAS DEL PROGRAMA
+El usuario tendra que tener los ficheros descargados de esta manera podrá acceder y abrir los ficheros correspondientes.
+
+###4. FUNCIONES IMPLEMENTADAS DEL PROGRAMA
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 *void minimo(data datos[], int cantidadenergias, nombre nombreenergia[]);
