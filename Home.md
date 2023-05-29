@@ -14,6 +14,7 @@
 
 *void minimo(data datos[], int cantidadenergias, nombre nombreenergia[]);
 *void mesmax(data datos[], int cantidadenergias, nombre nombreenergia[]);
+---------------------------------------------------------------------------------------------------------------------------------------------------------
  Estas dos funciones nos permite calcular el minimo y el maximo de cada meses con su nombre correspondiente
 *void promedioYporcentaje(data datos[], int cantidadenergias);
  Calculo del promedio para posteriormente representar el porcentaje 
