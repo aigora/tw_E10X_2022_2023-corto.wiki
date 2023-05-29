@@ -17,7 +17,9 @@ Crear un programa que nos ayude a comparar y complementar los datos obtenidos de
 2. CONTENIDO
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 El programa comienza con un menu principal con 4 opciones a realizar en las cuales podemos encontrar: 
+
 -Emisiones de CO2
+
   *2019-2020. Este año representa la transicion del Covid19, donde podremos observar una disminucion de la producción de las emisiones
 
    ![Image](https://github.com/aigora/tw_E10X_2022_2023-corto/blob/master/Image/comp%20covid)
