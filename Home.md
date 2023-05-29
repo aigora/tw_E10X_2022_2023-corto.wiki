@@ -6,10 +6,11 @@
 * Explicación sobre las funciones implementadas, sus prototipos y el porqué de la organización que habéis elegido. 
 * En caso de utilizar ficheros, una explicación de los ficheros utilizados, su formato ( orden en el que se guardan los datos, espaciado etc.), su utilidad, y cómo se realiza el acceso a los datos que contienen.
 
-## 1. OBJETIVOS PRINCIPALES
-* Crear un programa donde nos ayude a comparar y complementar los datos obtenidos en la Red Eléctrica Española en el cual nos enfocaremos principalmente en los eventos ocurridos en los últimos años que han podido afectar a la producción de la energía, sus emisiones, y el coste correspondiente. Intentaremos proporcionar datos estadísticos que nos ayuden a enfocar nuestra tesis, en este caso separamos los años 2019-2020 con la llegada del Covid-19 y 2021-2022 la guerra de Ucrania. Esperamos encontrar un punto de inflexión de la producción mencionado anteriormente en los años críticos producido por los eventos.
-Tras finalizar el programa hemos concluido una afirmación de nuestra tesis propuesta, donde vemos un claro descenso en la emisión de CO2 en el año del Covid-19 tras el estado de alarma, por otra parte una subida de precios sin precedentes del precio en MWh tras el estallido de la Guerra de Ucrania llegando inclusive cerca del 200%. Estos datos los detallaremos mas en el contenido del trabajo
-## 2. CONTENIDO Y FUNCIONALIDADES IMPLEMENTADAS 
+##1. OBJETIVO DEL PROYECTO
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+*Crear un programa que nos ayude a comparar y complementar los datos obtenidos de la Red Eléctrica Española. Nos enfocaremos principalmente en los eventos ocurridos en los últimos años que han afectado a la producción de la energía, sus emisiones, y su coste correspondiente. Intentaremos proporcionar datos estadísticos que nos ayuden a enfocar nuestra tesis, en este caso separaremos los años 2019-2020 con la llegada del Covid-19, y 2021-2022 con la Guerra de Ucrania. Esperamos encontrar un punto de inflexión de la producción mencionada anteriormente en estos años críticos producido por estos acontecimientos. Tras finalizar el programa, hemos confirmado la hipótesis de nuestra tesis propuesta: hemos visto un claro descenso en la emisión de CO2 en el año del Covid-19 debido al estado de alarma. Por otra parte, hemos observado una subida sin precedentes del precio en MWh tras el estallido de la Guerra de Ucrania, llegando  casi al 200%. Los detalles d esta información aparecen en el contenido del trabajo.
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+##2. CONTENIDO Y FUNCIONALIDADES IMPLEMENTADAS 
 El trabajo se estructura en torno a un menú principal que permite elegir que funcionalidad desea utilizar.
 Éste menú lo hemos hecho usando un switch case:
 
