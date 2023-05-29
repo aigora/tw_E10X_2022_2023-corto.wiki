@@ -32,7 +32,7 @@ anterior, como se muestra en la siguiente imagen
 
 -Estructuras
 
-  En este apartado podemos observar las estructuras de la generación con y sin emisiones de CO2 %, donde 
+  En este apartado podemos observar las estructuras de la generación con y sin emisiones de CO2 %, donde predominan las estructuras sin emisiones de CO2
 
   ![Image](https://github.com/aigora/tw_E10X_2022_2023-corto/blob/master/Image/Estructura)
 
