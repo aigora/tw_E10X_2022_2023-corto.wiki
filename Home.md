@@ -23,8 +23,6 @@ El trabajo se estructura en torno a un menú principal que permite elegir que fu
     printf("Presione 1 si desea ver la comparacion entre la energia prevista y la necesitada.\n");
     printf("Presione 2 si desea ver la clasificacion de las energias.\n");
     printf("Presione 3 si desea ver la energia renovable producida cada año.\n");
-
-
     printf("Presione 4 si desea ver la energia no renovable producida cada año.\n");
 
     scanf("%i",&accion);
