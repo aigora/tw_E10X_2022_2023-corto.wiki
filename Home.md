@@ -9,6 +9,25 @@
 ##1. OBJETIVO DEL PROYECTO
 
 *Crear un programa que nos ayude a comparar y complementar los datos obtenidos de la Red Eléctrica Española. Nos enfocaremos principalmente en los eventos ocurridos en los últimos años que han afectado a la producción de la energía, sus emisiones, y su coste correspondiente. Intentaremos proporcionar datos estadísticos que nos ayuden a enfocar nuestra tesis, en este caso separaremos los años 2019-2020 con la llegada del Covid-19, y 2021-2022 con la Guerra de Ucrania. Esperamos encontrar un punto de inflexión de la producción mencionada anteriormente en estos años críticos producido por estos acontecimientos. Tras finalizar el programa, hemos confirmado la hipótesis de nuestra tesis propuesta: hemos visto un claro descenso en la emisión de CO2 en el año del Covid-19 debido al estado de alarma. Por otra parte, hemos observado una subida sin precedentes del precio en MWh tras el estallido de la Guerra de Ucrania, llegando  casi al 200%. Los detalles d esta información aparecen en el contenido del trabajo.
+
+##2. Funciones IMPLEMENTADAS
+
+*void minimo(data datos[], int cantidadenergias, nombre nombreenergia[]);
+*void mesmax(data datos[], int cantidadenergias, nombre nombreenergia[]);
+ Estas dos funciones nos permite calcular el minimo y el maximo de cada meses con su nombre correspondiente
+*void promedioYporcentaje(data datos[], int cantidadenergias);
+void ranking(double suma[], int n, nombre nombreenergia[]);
+void diferencias(data datos[],int cantidadenergias,nombre nombreenergia[]);
+
+void calcularPorcentaje(data datos[], int cantidadenergias,double suma2[],nombre nombreenergia[],float total);
+
+void analizarVariacion(float precios[], int numAnos);
+
+void calcularPromedio(float precios[], int numAnos);
+
+const char* obtmesano(int mes);
+
+
 ##2. CONTENIDO Y FUNCIONALIDADES IMPLEMENTADAS 
 El trabajo se estructura en torno a un menú principal que permite elegir que funcionalidad desea utilizar.
 Éste menú lo hemos hecho usando un switch case:
