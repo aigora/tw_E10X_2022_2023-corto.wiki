@@ -2,11 +2,11 @@
 ###  ÍNDICE
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-* Explicación del contenido del trabajo y sus objetivos iniciales.
-* Funcionalidades implementadas, apoyándoos en imágenes de la salida por consola y una breve explicación de las mismas.
-* Una breve guía de utilización de vuestro programa, es decir, un tutorial para que cualquier persona pueda utilizarlo.
-* Explicación sobre las funciones implementadas, sus prototipos y el porqué de la organización que habéis elegido. 
-* En caso de utilizar ficheros, una explicación de los ficheros utilizados, su formato ( orden en el que se guardan los datos, espaciado etc.), su utilidad, y cómo se realiza el acceso a los datos que contienen.
+* 1.Explicación del contenido del trabajo y sus objetivos iniciales.
+* 2.Funcionalidades implementadas, apoyándoos en imágenes de la salida por consola y una breve explicación de las mismas.
+* 3.Una breve guía de utilización de vuestro programa, es decir, un tutorial para que cualquier persona pueda utilizarlo.
+* 4.Explicación sobre las funciones implementadas, sus prototipos y el porqué de la organización que habéis elegido. 
+* 5.n caso de utilizar ficheros, una explicación de los ficheros utilizados, su formato ( orden en el que se guardan los datos, espaciado etc.), su utilidad, y cómo se realiza el acceso a los datos que contienen.
 
 ### 1. OBJETIVO DEL PROYECTO
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -194,3 +194,36 @@ El usuario tendra que tener los ficheros descargados de esta manera podrá acced
 *const char* obtmesano(int mes);
 
  Guardamos en un puntero los valores de los meses y su año correspondiente para luego denominarlo junto con el numero del mes
+
+
+###5.FICHEROS USADOS
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Los ficheros que hemos usado son:
+
+"generacion_por_tecnologias_21_22_puntos_simplificado.csv"
+
+Muestra energía renovable
+
+"19-20.csv"
+
+Emisiones de CO2 en 2019-2020
+
+"21-22.csv"
+
+Emisiones de CO2 en 2020-2021
+
+"Estructura.csv"
+
+Estructuras  con/sin CO2 en %
+
+"Estructura_Generacion_Tecnologias_2019-2020.csv"
+
+Energía generada 2019-2020
+
+"Estructura_Generacion_Tecnologias_2021-2022.csv"
+
+Energía generada 2021-2022
+
+
+
