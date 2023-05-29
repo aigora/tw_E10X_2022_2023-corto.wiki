@@ -20,15 +20,21 @@ El programa comienza con un menu principal con 4 opciones a realizar en las cual
 
 -Emisiones de CO2
 
-  *2019-2020. Este año representa la transicion del Covid19, donde podremos observar una disminucion de la producción de las emisiones
+  *2019-2020. Este año representa la transicion del Covid19, donde podremos observar una disminucion de la producción de las emisiones, esto se debió al cierre de las fábricas por el estado de alarma llevado a cabo como medida preventiva ante la Covid19 el 14 de marzo de 2020. En el programa podemos acceder a los máximos y mínimos de cada mes, donde se observar que los meses con menos emisión en los dos años es justo después del estado de alarma, mientras que la máxima emisión se sitúa en el año anterior.
 
    ![Image](https://github.com/aigora/tw_E10X_2022_2023-corto/blob/master/Image/comp%20covid)
   
-  *2021-2022. Estos dos años representan una etapa estable del Covid19, donde presenciamos que en 2021, gracias a la reapertura de las fábricas, la mayor parte de las emisiones han vuelto a aumentar, hasta que llegamos a 2022 y presenciamos una estabilidad en la emision 
+  *2021-2022. Estos dos años representan una etapa estable del Covid19, donde presenciamos que en 2021, gracias a la reapertura de las fábricas, la mayor 
+parte de las emisiones han vuelto a aumentar, hasta que llegamos a 2022 y presenciamos una estabilidad en la emision, que disminuye con respecto al año 
+anterior, como se muestra en la siguiente imagen
 
   ![Image](https://github.com/aigora/tw_E10X_2022_2023-corto/blob/master/Image/20212022)
 
-  
+-Estructuras
+
+  En este apartado podemos observar las estructuras de la generación con y sin emisiones de CO2 %, donde 
+
+  ![Image](https://github.com/aigora/tw_E10X_2022_2023-corto/blob/master/Image/Estructura)
 
 4. FUNCIONES IMPLEMENTADAS DEL PROGRAMA
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
