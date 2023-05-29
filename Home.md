@@ -1,5 +1,7 @@
 # **WIKI CORTOCIRCUITO**
 ###  ÍNDICE
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
 * Explicación del contenido del trabajo y sus objetivos iniciales.
 * Funcionalidades implementadas, apoyándoos en imágenes de la salida por consola y una breve explicación de las mismas.
 * Una breve guía de utilización de vuestro programa, es decir, un tutorial para que cualquier persona pueda utilizarlo.
@@ -7,6 +9,8 @@
 * En caso de utilizar ficheros, una explicación de los ficheros utilizados, su formato ( orden en el que se guardan los datos, espaciado etc.), su utilidad, y cómo se realiza el acceso a los datos que contienen.
 
 ##1. OBJETIVO DEL PROYECTO
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
 
 *Crear un programa que nos ayude a comparar y complementar los datos obtenidos de la Red Eléctrica Española. Nos enfocaremos principalmente en los eventos ocurridos en los últimos años que han afectado a la producción de la energía, sus emisiones, y su coste correspondiente. Intentaremos proporcionar datos estadísticos que nos ayuden a enfocar nuestra tesis, en este caso separaremos los años 2019-2020 con la llegada del Covid-19, y 2021-2022 con la Guerra de Ucrania. Esperamos encontrar un punto de inflexión de la producción mencionada anteriormente en estos años críticos producido por estos acontecimientos. Tras finalizar el programa, hemos confirmado la hipótesis de nuestra tesis propuesta: hemos visto un claro descenso en la emisión de CO2 en el año del Covid-19 debido al estado de alarma. Por otra parte, hemos observado una subida sin precedentes del precio en MWh tras el estallido de la Guerra de Ucrania, llegando  casi al 200%. Los detalles d esta información aparecen en el contenido del trabajo.
 
@@ -14,6 +18,8 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 *void minimo(data datos[], int cantidadenergias, nombre nombreenergia[]);
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
 
 *void mesmax(data datos[], int cantidadenergias, nombre nombreenergia[]);
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
