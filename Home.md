@@ -13,6 +13,7 @@
 ##2. FUNCIONES IMPLEMENTADAS
 
 *void minimo(data datos[], int cantidadenergias, nombre nombreenergia[]);
+
 *void mesmax(data datos[], int cantidadenergias, nombre nombreenergia[]);
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
  Estas dos funciones nos permite calcular el minimo y el maximo de cada meses con su nombre correspondiente
@@ -21,19 +22,37 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
  Calculo del promedio para posteriormente representar el porcentaje 
+
 *void ranking(double suma[], int n, nombre nombreenergia[]);
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
  Esta funcion reordena los datos y los clasifica del mayor al menor alterando tambien su nombre
+
 *void diferencias(data datos[],int cantidadenergias,nombre nombreenergia[]);
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
  Esta funcion se implementa para demostrar las variaciones que ha sufrido los años por los eventos
+
 *void calcularPorcentaje(data datos[], int cantidadenergias,double suma2[],nombre nombreenergia[],float total);
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
  Calculo de porcentaje de cada tipo de energia
+
 *void analizarVariacion(float precios[], int numAnos);
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
  Aqui analizamos mas a profundo los diferentes impactos que tuvieron en la energia en cuanto a coste
+
 *void calcularPromedio(float precios[], int numAnos);
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
  Calculamos el promedio de precios a lo largo de los años
 
 *const char* obtmesano(int mes);
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
  Guardamos en un puntero los valores de los meses y su año correspondiente para luego denominarlo junto con el numero del mes
+
 
 
 ##2. CONTENIDO
