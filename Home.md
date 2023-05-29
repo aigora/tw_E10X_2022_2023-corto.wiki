@@ -140,7 +140,7 @@ En la tercera opción puedes elegir que mes quieres consultar:
 
 En esta función podemos encontrar datos estadísticos de los 2019-2020 y 2021-2022 en este caso analizaremos además del informe estadístico hemos añadido un análisis de la variación respecto del mercado de 2017 a 2022 donde se puede apreciar la disminución del coste en Covid pero una subida al 200% tras el estallido de la guerra de Ucrania
 
-antonio en esta lnea la foto
+![Image](https://github.com/aigora/tw_E10X_2022_2023-corto/blob/master/Image/Coste)
 
 
 Como podemos observar a día de hoy, somos testigos del impacto tanto económica y medioambiental que causa dichos eventos históricos y nos ha parecido interesante enfocar nuestro proyecto analizando las consecuencias que ha dejado atrás dándole así un significado a nuestro programa a pesar de ser muy simple podemos contrastar los datos anteriormente vistos.
